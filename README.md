@@ -111,15 +111,6 @@
       <!-- Static badge: GitHub counts the Nexus page HTML as this repo's top language. -->
       <img src="https://img.shields.io/badge/c%2B%2B%20%C2%B7%20rust-1C8C8C?style=flat-square" alt="Main language" />
     </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/MotherSphere/stellar-blade-coop"><b>stellar-blade-coop</b></a><br>
-      <sub>MotherSphere</sub><br><br>
-      <img src="https://avatars.githubusercontent.com/u/235695427?v=4&s=96" width="64" align="left" alt="" />
-      Two-player online co-op for Stellar Blade on PC, linked through Steam. Each player sees the other's EVE in their own world, and enemies can be shared. UE4SS mod in Lua with a native DLL, experimental beta.
-      <br clear="left"><br><br>
-      <img src="https://img.shields.io/github/stars/MotherSphere/stellar-blade-coop?style=flat-square&color=1C8C8C&logo=github&label=stars" alt="GitHub stars" />
-      <img src="https://img.shields.io/github/languages/top/MotherSphere/stellar-blade-coop?style=flat-square&color=1C8C8C" alt="Main language" />
-    </td>
   </tr>
 </table>
 
